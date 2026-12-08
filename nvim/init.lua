@@ -1,3 +1,4 @@
+require("neovide.neovide")
 require("lazy.lazy")
 require("config.autocmds")
 require("config.keymaps")

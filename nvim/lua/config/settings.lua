@@ -13,7 +13,7 @@ vim.opt.wrap = false
 
 -- colors
 vim.opt.termguicolors = true
-vim.cmd("colorscheme monochrome")
+vim.cmd("colorscheme default")
 
 -- indentation
 vim.opt.expandtab = true
